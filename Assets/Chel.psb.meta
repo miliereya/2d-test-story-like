@@ -14722,26 +14722,6 @@ ScriptedImporter:
     flatten: 0
     isImported: 1
     isVisible: 1
-  - name: R Leg
-    spriteName: R Leg
-    isGroup: 0
-    parentIndex: -1
-    spriteID: d9a4ac0176e7ad045a502a9fe5be891f
-    layerID: 20
-    mosaicPosition: {x: 1648, y: 1020}
-    flatten: 0
-    isImported: 1
-    isVisible: 1
-  - name: R Foot
-    spriteName: R Foot
-    isGroup: 0
-    parentIndex: -1
-    spriteID: aecd3fea2f34db34f85d689ba1fc3d01
-    layerID: 19
-    mosaicPosition: {x: 1105, y: 2271}
-    flatten: 0
-    isImported: 1
-    isVisible: 1
   - name: L Leg
     spriteName: L Leg
     isGroup: 0
@@ -14759,6 +14739,26 @@ ScriptedImporter:
     spriteID: 406f543cd45fe2e418a799f2b62ad523
     layerID: 17
     mosaicPosition: {x: 1008, y: 2271}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R Leg
+    spriteName: R Leg
+    isGroup: 0
+    parentIndex: -1
+    spriteID: d9a4ac0176e7ad045a502a9fe5be891f
+    layerID: 20
+    mosaicPosition: {x: 1648, y: 1020}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R Foot
+    spriteName: R Foot
+    isGroup: 0
+    parentIndex: -1
+    spriteID: aecd3fea2f34db34f85d689ba1fc3d01
+    layerID: 19
+    mosaicPosition: {x: 1105, y: 2271}
     flatten: 0
     isImported: 1
     isVisible: 1

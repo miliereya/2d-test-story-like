@@ -345,7 +345,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: bde411b2598b3c54db08979dd9973f2e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 9186a7b96eec0a240a5455a4e40d8e13, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -401,11 +401,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7552582706839291426, guid: a7020979e741f7e41913290a3056f7d1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.6712798
+      value: -1.36
       objectReference: {fileID: 0}
     - target: {fileID: -7552582706839291426, guid: a7020979e741f7e41913290a3056f7d1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.3511114
+      value: -3.57
       objectReference: {fileID: 0}
     - target: {fileID: -7552582706839291426, guid: a7020979e741f7e41913290a3056f7d1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -523,6 +523,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8653719598885068355, guid: a7020979e741f7e41913290a3056f7d1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1608630747}
+    - targetCorrespondingSourceObject: {fileID: -8653719598885068355, guid: a7020979e741f7e41913290a3056f7d1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1608630748}
   m_SourcePrefab: {fileID: 4843985084834002234, guid: a7020979e741f7e41913290a3056f7d1, type: 3}
 --- !u!1 &1608630746 stripped
 GameObject:
@@ -551,6 +554,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!210 &1608630748
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1608630746}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 2
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &1655876937
 GameObject:
   m_ObjectHideFlags: 0

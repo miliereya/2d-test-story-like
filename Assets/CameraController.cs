@@ -4,15 +4,18 @@ using UnityEngine.InputSystem;
 public sealed class CameraController : MonoBehaviour
 {
     [SerializeField] private float moveSpeed = 10f;
-    [SerializeField] private float zoomSpeed = 5f;
-    [SerializeField] private float minZoom = 2f;
-    [SerializeField] private float maxZoom = 15f;
+    [SerializeField] private float zoomLerpSpeed = 12f;
+    [SerializeField] private float zoomInMultiplier = 0.5f;
 
     private Camera _camera;
+    private float _defaultOrthographicSize;
+    private float _targetOrthographicSize;
 
     private void Awake()
     {
         _camera = GetComponent<Camera>();
+        _defaultOrthographicSize = _camera.orthographicSize;
+        _targetOrthographicSize = _defaultOrthographicSize;
     }
 
     private void Update()
@@ -29,12 +32,15 @@ public sealed class CameraController : MonoBehaviour
 
         transform.position += (Vector3)(direction.normalized * moveSpeed * Time.deltaTime);
 
-        if (keyboard.qKey.isPressed)
-            _camera.orthographicSize += zoomSpeed * Time.deltaTime;
+        if (keyboard.qKey.wasPressedThisFrame)
+            _targetOrthographicSize = _defaultOrthographicSize * zoomInMultiplier;
 
-        if (keyboard.eKey.isPressed)
-            _camera.orthographicSize -= zoomSpeed * Time.deltaTime;
+        if (keyboard.eKey.wasPressedThisFrame)
+            _targetOrthographicSize = _defaultOrthographicSize;
 
-        _camera.orthographicSize = Mathf.Clamp(_camera.orthographicSize, minZoom, maxZoom);
+        _camera.orthographicSize = Mathf.Lerp(
+            _camera.orthographicSize,
+            _targetOrthographicSize,
+            1f - Mathf.Exp(-zoomLerpSpeed * Time.deltaTime));
     }
 }

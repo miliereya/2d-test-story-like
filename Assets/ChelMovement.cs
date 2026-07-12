@@ -36,10 +36,10 @@ public sealed class ChelMovement : MonoBehaviour
 
         var input = Vector2.zero;
 
-        if (keyboard.aKey.isPressed || keyboard.leftArrowKey.isPressed) input.x -= 1f;
-        if (keyboard.dKey.isPressed || keyboard.rightArrowKey.isPressed) input.x += 1f;
-        if (keyboard.sKey.isPressed || keyboard.downArrowKey.isPressed) input.y -= 1f;
-        if (keyboard.wKey.isPressed || keyboard.upArrowKey.isPressed) input.y += 1f;
+        if (keyboard.aKey.isPressed) input.x -= 1f;
+        if (keyboard.dKey.isPressed) input.x += 1f;
+        if (keyboard.sKey.isPressed) input.y -= 1f;
+        if (keyboard.wKey.isPressed) input.y += 1f;
 
         var direction = input.normalized;
         transform.position += (Vector3)(direction * moveSpeed * Time.deltaTime);

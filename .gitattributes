@@ -128,7 +128,10 @@ Packages/packages-lock.json linguist-generated
 *.jpeg                  lfs
 *.jpg                   lfs
 *.pict                  lfs
-*.png                   lfs
+# Keep PNG assets in regular Git. Small Unity sprites should remain available
+# even when the repository's Git LFS bandwidth quota is exhausted.
+*.png                   binary
+*.PNG                   binary
 *.psd                   lfs
 *.tga                   lfs
 *.tif                   lfs
